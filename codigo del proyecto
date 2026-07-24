@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DonarConCorazón - Cuaderno de Campo</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuente de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Portada -->
+    <header class="hero">
+        <div class="container hero-content">
+            <span class="badge"><i class="fa-solid fa-heart"></i> Proyecto Solidario & Tecnológico</span>
+            <h1>DonarConCorazón</h1>
+            <p class="subtitle">Conectando a personas que desean donar con quienes necesitan apoyo, eliminando barreras y fomentando la solidaridad comunitaria.</p>
+            <div class="hero-buttons">
+                <a href="#introduccion" class="btn btn-primary">Explorar Proyecto</a>
+                <a href="#desarrollo" class="btn btn-secondary">Ver Desarrollo</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegación por Índice -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo"><i class="fa-solid fa-hand-holding-heart"></i> DCC Cuaderno</a>
+            <ul class="nav-links">
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#marco-teorico">Marco Teórico</a></li>
+                <li><a href="#desarrollo">Desarrollo</a></li>
+                <li><a href="#conclusion">Conclusión</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="container main-content">
+
+        <!-- 1. Introducción -->
+        <section id="introduccion" class="card">
+            <h2><i class="fa-solid fa-circle-info"></i> 1. Introducción</h2>
+            <p><strong>DonarConCorazón</strong> es una plataforma web diseñada para conectar a personas que desean donar con quienes necesitan apoyo, eliminando barreras y facilitando el intercambio de recursos. Se pueden donar objetos, alimentos, ropa o realizar aportes monetarios, con total transparencia y seguridad.</p>
+            <p>El proyecto combina el uso de tecnologías web con valores solidarios: fomenta la reutilización de bienes, reduce el desperdicio y fortalece los lazos comunitarios. Además, permite aplicar conocimientos de programación, diseño, gestión de bases de datos y redes, desarrollando competencias digitales y sociales fundamentales.</p>
+        </section>
+
+        <!-- 2. Marco Teórico -->
+        <section id="marco-teorico" class="card">
+            <h2><i class="fa-solid fa-book-open"></i> 2. Marco Teórico</h2>
+            <p>El proyecto se sustenta en tres ejes principales: la solidaridad como práctica social, el desarrollo de plataformas web y la gestión transparente de recursos.</p>
+            
+            <div class="grid-3">
+                <div class="feature-box">
+                    <i class="fa-solid fa-hands-holding-child"></i>
+                    <h3>Solidaridad y donaciones</h3>
+                    <p>La donación es una manifestación de apoyo mutuo. Según estudios locales, muchas personas tienen voluntad de ayudar pero carecen de canales claros, seguros y fáciles de usar.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h3>Tecnología web</h3>
+                    <p>Se utilizan lenguajes y herramientas como HTML, CSS, JavaScript, Node.js y MySQL para crear un espacio accesible desde cualquier dispositivo con internet.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Confianza y transparencia</h3>
+                    <p>Sistemas de reputación, verificación de usuarios y reportes claros inspirados en iniciativas como Freecycle o Nextdoor, adaptados a la realidad de Uruguay.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Desarrollo -->
+        <section id="desarrollo" class="card">
+            <h2><i class="fa-solid fa-gears"></i> 3. Desarrollo</h2>
+
+            <!-- 3.1 -->
+            <div class="sub-section">
+                <h3>3.1 Selección del proyecto y competencias</h3>
+                <p>El proyecto surge de identificar necesidades reales en la comunidad y la posibilidad de aplicar los conocimientos aprendidos en el curso.</p>
+                <div class="dual-list">
+                    <div class="list-card">
+                        <h4><i class="fa-solid fa-bullseye"></i> Competencias</h4>
+                        <ul>
+                            <li>Aplicar conocimientos tecnológicos para resolver problemas sociales.</li>
+                            <li>Diseñar interfaces amigables y accesibles para todo público.</li>
+                            <li>Gestionar información de forma segura y ordenada.</li>
+                            <li>Trabajar en equipo y comunicar ideas de forma clara.</li>
+                        </ul>
+                    </div>
+                    <div class="list-card">
+                        <h4><i class="fa-solid fa-check-to-slot"></i> Criterios de logro</h4>
+                        <ul>
+                            <li>Identifica las necesidades de la comunidad respecto a donaciones.</li>
+                            <li>Diseña y construye una plataforma web funcional.</li>
+                            <li>Integra herramientas digitales para la gestión de usuarios y contenidos.</li>
+                            <li>Analiza los resultados de la encuesta y valida la utilidad del proyecto.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3.2 -->
+            <div class="sub-section">
+                <h3>3.2 Evidencias de la problemática</h3>
+                <p>Al investigar la realidad local, detectamos las siguientes problemáticas:</p>
+                <ul class="problem-list">
+                    <li><i class="fa-solid fa-triangle-exclamation"></i> Muchos objetos, ropa o alimentos útiles se descartan porque no hay un lugar claro para donarlos.</li>
+                    <li><i class="fa-solid fa-triangle-exclamation"></i> Las personas que necesitan ayuda no siempre saben dónde buscar o cómo pedirla.</li>
+                    <li><i class="fa-solid fa-triangle-exclamation"></i> Los canales existentes suelen tener pocos horarios o ubicaciones lejanas.</li>
+                    <li><i class="fa-solid fa-triangle-exclamation"></i> Existe desconfianza sobre el destino real de las donaciones.</li>
+                </ul>
+            </div>
+
+            <!-- 3.3 & 3.4 & 3.5 -->
+            <div class="sub-section">
+                <h3>3.3, 3.4 y 3.5 Encuestas y Resultados</h3>
+                <p>Tras evaluar opciones como <em>Ayuda en Línea</em> o <em>Compartir es Vivir</em>, elegimos <strong>DonarConCorazón</strong>. Diseñamos un cuestionario aplicado a vecinos y familias con resultados contundentes:</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-number">88%</span>
+                        <span class="stat-label">Ha donado alguna vez (ropa, alimentos u objetos)</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">96%</span>
+                        <span class="stat-label">Usaría o consideraría usar una plataforma digital</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">64%</span>
+                        <span class="stat-label">Valora la seguridad y transparencia por encima de todo</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3.6 & 3.7 -->
+            <div class="sub-section">
+                <h3>3.6 Antecedentes y 3.7 Planificación</h3>
+                <p>Analizamos referentes como <em>Freecycle</em>, <em>Nextdoor</em>, <em>Banco de Alimentos</em> y <em>Techo Uruguay</em>, definiendo el local <strong>“La Fé” en Guichón</strong> como espacio físico de apoyo.</p>
+                
+                <h4>Cronograma de Planificación</h4>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Fecha</th>
+                                <th>Actividad</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Marzo 2024</td>
+                                <td>Conformación del equipo y elección del proyecto</td>
+                            </tr>
+                            <tr>
+                                <td>Abril - Mayo 2024</td>
+                                <td>Redacción de objetivos, introducción y marco teórico</td>
+                            </tr>
+                            <tr>
+                                <td>Junio - Julio 2024</td>
+                                <td>Investigación de antecedentes y realización de encuestas</td>
+                            </tr>
+                            <tr>
+                                <td>Agosto - Diciembre 2024</td>
+                                <td>Definición de ubicación, recursos, software y roles</td>
+                            </tr>
+                            <tr>
+                                <td>Marzo - Diciembre 2025</td>
+                                <td>Maquetación, programación y diseño de la plataforma</td>
+                            </tr>
+                            <tr>
+                                <td>Enero - Mayo 2026</td>
+                                <td>Pruebas, ajustes y preparación de entrega final</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Conclusión -->
+        <section id="conclusion" class="card">
+            <h2><i class="fa-solid fa-flag-checkered"></i> 4. Conclusión</h2>
+            <p>El proyecto <strong>DonarConCorazón</strong> demostró ser una iniciativa útil, viable y con gran aceptación en la comunidad. Logramos unir la tecnología con la solidaridad, creando una herramienta que responde a necesidades reales y que además nos permitió aprender y aplicar todo lo visto en el curso.</p>
+            <p>A futuro, buscamos asociarnos con organizaciones locales y ampliar el alcance a más zonas del país, manteniendo siempre como valores principales la transparencia, la confianza y el apoyo mutuo.</p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 DonarConCorazón — Cuaderno de Campo Digital. Todos los derechos reservados.</p>
+            <p>Espacio físico de apoyo: Local “La Fé”, Guichón.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
